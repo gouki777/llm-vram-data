@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:10:59.123Z",
+  "updated_at": "2026-12-29T01:35:46.140Z",
   "schema_version": 1,
   "models": [
     {
@@ -39,7 +39,7 @@
         "kv_max_context_gb_int4": 21.5
       },
       "override_kv_per_token_kb": null,
-      "crawled_at": "2026-12-22T00:10:38.681Z",
+      "crawled_at": "2026-12-29T01:35:26.920Z",
       "stale": false,
       "qk_rope_head_dim": 64,
       "note": "压缩注意力，KV 不能套标准公式，需人工填实测值"
@@ -79,7 +79,7 @@
         "kv_max_context_gb_int4": 16
       },
       "override_kv_per_token_kb": null,
-      "crawled_at": "2026-12-22T00:10:40.924Z",
+      "crawled_at": "2026-12-29T01:35:29.015Z",
       "stale": false
     },
     {
@@ -119,7 +119,7 @@
         "kv_max_context_gb_int4": 30.5
       },
       "override_kv_per_token_kb": null,
-      "crawled_at": "2026-12-22T00:10:42.609Z",
+      "crawled_at": "2026-12-29T01:35:30.578Z",
       "stale": false,
       "qk_rope_head_dim": 64,
       "note": "压缩注意力，KV 不能套标准公式，需人工填实测值"
@@ -160,7 +160,7 @@
         "kv_max_context_gb_int4": 105
       },
       "override_kv_per_token_kb": null,
-      "crawled_at": "2026-12-22T00:10:44.300Z",
+      "crawled_at": "2026-12-29T01:35:32.149Z",
       "stale": false
     },
     {
@@ -199,7 +199,7 @@
         "kv_max_context_gb_int4": 36
       },
       "override_kv_per_token_kb": null,
-      "crawled_at": "2026-12-22T00:10:45.985Z",
+      "crawled_at": "2026-12-29T01:35:33.708Z",
       "stale": false
     },
     {
@@ -237,7 +237,7 @@
         "kv_max_context_gb_int4": 1.41
       },
       "override_kv_per_token_kb": null,
-      "crawled_at": "2026-12-22T00:10:48.229Z",
+      "crawled_at": "2026-12-29T01:35:35.788Z",
       "stale": false
     },
     {
@@ -275,7 +275,7 @@
         "kv_max_context_gb_int4": 2.5
       },
       "override_kv_per_token_kb": null,
-      "crawled_at": "2026-12-22T00:10:50.487Z",
+      "crawled_at": "2026-12-29T01:35:37.881Z",
       "stale": false
     },
     {
@@ -313,7 +313,7 @@
         "kv_max_context_gb_int4": 1.84
       },
       "override_kv_per_token_kb": null,
-      "crawled_at": "2026-12-22T00:10:52.743Z",
+      "crawled_at": "2026-12-29T01:35:40.013Z",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
         "kv_max_context_gb_int4": 43.75
       },
       "override_kv_per_token_kb": null,
-      "crawled_at": "2026-12-22T00:10:59.123Z",
+      "crawled_at": "2026-12-29T01:35:46.139Z",
       "stale": false,
       "note": "音视频多模态生成模型 (MiniMaxH3Transformer3DModel)，全套物理体积 464.1 GB"
     }
